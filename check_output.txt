@@ -1,0 +1,14 @@
+Dicke trace and output identities passed
+X basis amplitudes and off-diagonal sum passed
+interval -1 -1/2 ascending signs ++++------ +++-------
+interval -1/2 0 ascending signs ---------0 --------++
+interval 0 1 ascending signs 0+++++++-- ++++++++--
+One sign variation per interval for every interior field
+field 1/100 isolated y, multiplicity, approximate b at midpoint
+-38033293/50590326 -37590894/50001865 1 254.367226475
+-44743/13423161 -45943/13783168 1 191.993600204
+12515304/16735769 11895497/15906948 1 256.216076023
+field 1/5 isolated y, multiplicity, approximate b at midpoint
+-12152935/15266977 -6758092/8489771 1 236.941233720
+-1161547/17558551 -879841/13300136 1 189.472047271
+13137002/18368323 7409377/10359885 1 273.889491516
